@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="star.css">
+</head>
+<body>
+  
+<script>
+      axios.get("https://api.football-data.org/v4/matches", {
+        headers: { "X-Auth-Token": "SUA_API_KEY" }
+      })
+      .then(res => {
+        console.log(res.data.matches);
+    });
+</script>
+</body>
+</html>
